@@ -1,0 +1,22 @@
+# Pepito - dependances Python
+# ===========================
+
+# Interface graphique
+PySide6>=6.6.0
+
+# Synthese vocale (TTS) - offline, Windows SAPI5
+pyttsx3>=2.90
+
+# Reconnaissance vocale (STT)
+SpeechRecognition>=3.10.0
+
+# Audio via sounddevice (remplace PyAudio, compatible Python 3.14)
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Capture ecran
+Pillow>=10.0.0
+
+# Whisper STT offline (optionnel, lourd ~1GB)
+# openai-whisper>=20231117
+# torch>=2.0.0

@@ -1,0 +1,50 @@
+{
+  "_comment": "Commandes personnalisées JARVIS. Ajoutez vos propres raccourcis ici.",
+  "_format": {
+    "trigger": "phrase déclenchante (regex supporté)",
+    "action": "type d'action",
+    "params": "paramètres selon le type d'action"
+  },
+  "_action_types": {
+    "open_app": "ouvre une application",
+    "open_url": "ouvre une URL",
+    "open_folder": "ouvre un dossier",
+    "run_command": "exécute une commande shell",
+    "respond": "répond avec un texte fixe"
+  },
+
+  "commands": [
+    {
+      "trigger": "mon projet",
+      "action": "open_folder",
+      "params": {
+        "path": "C:\\Users\\VotreNom\\Documents\\MonProjet"
+      },
+      "description": "Ouvre votre dossier projet"
+    },
+    {
+      "trigger": "réunion",
+      "action": "open_url",
+      "params": {
+        "url": "https://meet.google.com"
+      },
+      "description": "Ouvre Google Meet"
+    },
+    {
+      "trigger": "serveur local",
+      "action": "open_url",
+      "params": {
+        "url": "http://localhost:8000"
+      },
+      "description": "Ouvre le serveur de dev local"
+    },
+    {
+      "trigger": "mes notes",
+      "action": "open_folder",
+      "params": {
+        "path": "Documents"
+      },
+      "description": "Ouvre le dossier Documents"
+    }
+  ]
+}
